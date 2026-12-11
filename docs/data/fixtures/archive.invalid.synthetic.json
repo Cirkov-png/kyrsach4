@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "datasetKind": "synthetic",
+  "origin": {
+    "platform": "archive",
+    "authority": "local",
+    "profileExternalId": "demo-profile"
+  },
+  "posts": [
+    {
+      "externalId": "demo-1",
+      "publishedAt": "2026-11-01T09:15:00Z",
+      "text": "Учебная запись с ошибкой.",
+      "language": "ru",
+      "hashtags": [],
+      "metricsObservedAt": "2026-11-02T08:00:00Z",
+      "metrics": {
+        "likes": -1,
+        "replies": 0,
+        "reposts": 0
+      }
+    }
+  ]
+}

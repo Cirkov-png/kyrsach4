@@ -1,0 +1,34 @@
+{
+  "feed": [
+    {
+      "post": {
+        "uri": "at://did:example:demo/app.bsky.feed.post/demo-1",
+        "author": {
+          "did": "did:example:demo"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-11-01T09:15:00Z",
+          "text": "Тестовая публикация #проект",
+          "langs": [
+            "ru"
+          ],
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#tag",
+                  "tag": "проект"
+                }
+              ]
+            }
+          ]
+        },
+        "likeCount": 4,
+        "replyCount": 0,
+        "repostCount": 1
+      }
+    }
+  ],
+  "cursor": "example-opaque-cursor"
+}

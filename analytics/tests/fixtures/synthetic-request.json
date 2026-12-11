@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "jobId": "12345678-1234-4234-8234-123456789abc",
+  "source": {"name": "Искусственная техническая проверка", "platform": "archive", "datasetKind": "synthetic", "partial": false},
+  "period": {"from": null, "to": null},
+  "parameters": {"maxClusters": 5, "seed": 42},
+  "posts": [
+    {"id": "synthetic-1", "publishedAt": "2026-01-01T10:00:00Z", "text": "космос планета звезда", "hashtags": ["космос"], "likes": 1, "replies": null, "reposts": 0},
+    {"id": "synthetic-2", "publishedAt": "2026-01-02T11:00:00Z", "text": "космос планета звезда", "hashtags": ["космос"], "likes": 2, "replies": null, "reposts": 0},
+    {"id": "synthetic-3", "publishedAt": "2026-01-03T12:00:00Z", "text": "космос планета звезда", "hashtags": ["космос"], "likes": 3, "replies": null, "reposts": 0},
+    {"id": "synthetic-4", "publishedAt": "2026-01-04T13:00:00Z", "text": "кухня рецепт суп", "hashtags": ["кухня"], "likes": 4, "replies": null, "reposts": 0},
+    {"id": "synthetic-5", "publishedAt": "2026-01-05T14:00:00Z", "text": "кухня рецепт суп", "hashtags": ["кухня"], "likes": 5, "replies": null, "reposts": 0},
+    {"id": "synthetic-6", "publishedAt": "2026-01-06T15:00:00Z", "text": "кухня рецепт суп", "hashtags": ["кухня"], "likes": 6, "replies": null, "reposts": 0},
+    {"id": "synthetic-7", "publishedAt": "2026-01-07T16:00:00Z", "text": "music guitar song", "hashtags": ["music"], "likes": 7, "replies": null, "reposts": 0},
+    {"id": "synthetic-8", "publishedAt": "2026-01-08T17:00:00Z", "text": "music guitar song", "hashtags": ["music"], "likes": 8, "replies": null, "reposts": 0},
+    {"id": "synthetic-9", "publishedAt": "2026-01-09T18:00:00Z", "text": "music guitar song", "hashtags": ["music"], "likes": 9, "replies": null, "reposts": 0}
+  ]
+}

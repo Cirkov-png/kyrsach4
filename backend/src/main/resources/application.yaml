@@ -1,0 +1,62 @@
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:18081}
+  error:
+    include-message: never
+spring:
+  application:
+    name: kyrsach4-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://127.0.0.1:15432/kyrsach4}
+    username: ${DB_USER:kyrsach4}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog.yaml
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:127.0.0.1:19092}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      acks: all
+      properties:
+        delivery.timeout.ms: 7000
+        request.timeout.ms: 3000
+        max.block.ms: 5000
+    consumer:
+      group-id: ${KAFKA_GROUP_ID:kyrsach4-analysis}
+      auto-offset-reset: earliest
+      enable-auto-commit: false
+      max-poll-records: 1
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      ack-mode: record
+  task:
+    scheduling:
+      pool:
+        size: 2
+logging:
+  pattern:
+    level: "%5p [requestId=%X{requestId:-none}]"
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
+  endpoint:
+    health:
+      show-details: never
+app:
+  analytics:
+    url: ${ANALYTICS_URL:http://127.0.0.1:18000}
+    token: ${ANALYTICS_TOKEN:}
+  analysis:
+    enabled: ${ANALYSIS_ENABLED:true}
+    topic: ${ANALYSIS_TOPIC:kyrsach4.analysis.requested}
+  security:
+    jwt-secret: ${JWT_SECRET}
+    secure-cookie: ${SECURE_COOKIE:true}

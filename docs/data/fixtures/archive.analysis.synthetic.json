@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "datasetKind": "synthetic",
+  "origin": {
+    "platform": "archive",
+    "authority": "local",
+    "profileExternalId": "analysis-demo-24-synthetic"
+  },
+  "posts": [
+    {
+      "externalId": "analysis-demo-01",
+      "publishedAt": "2026-11-01T08:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект ",
+      "language": "ru",
+      "hashtags": null,
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 0,
+        "replies": null,
+        "reposts": 0
+      }
+    },
+    {
+      "externalId": "analysis-demo-02",
+      "publishedAt": "2026-11-02T09:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 4,
+        "replies": 1,
+        "reposts": 1
+      }
+    },
+    {
+      "externalId": "analysis-demo-03",
+      "publishedAt": "2026-11-03T10:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 8,
+        "replies": 2,
+        "reposts": 2
+      }
+    },
+    {
+      "externalId": "analysis-demo-04",
+      "publishedAt": "2026-11-04T11:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 9,
+        "replies": 3,
+        "reposts": 3
+      }
+    },
+    {
+      "externalId": "analysis-demo-05",
+      "publishedAt": "2026-11-05T12:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 13,
+        "replies": 4,
+        "reposts": 0
+      }
+    },
+    {
+      "externalId": "analysis-demo-06",
+      "publishedAt": "2026-11-06T13:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 17,
+        "replies": null,
+        "reposts": 1
+      }
+    },
+    {
+      "externalId": "analysis-demo-07",
+      "publishedAt": "2026-11-07T14:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 18,
+        "replies": 6,
+        "reposts": 2
+      }
+    },
+    {
+      "externalId": "analysis-demo-08",
+      "publishedAt": "2026-11-08T15:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 22,
+        "replies": 0,
+        "reposts": 3
+      }
+    },
+    {
+      "externalId": "analysis-demo-09",
+      "publishedAt": "2026-11-09T16:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 26,
+        "replies": 1,
+        "reposts": 0
+      }
+    },
+    {
+      "externalId": "analysis-demo-10",
+      "publishedAt": "2026-11-10T17:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 27,
+        "replies": 2,
+        "reposts": 1
+      }
+    },
+    {
+      "externalId": "analysis-demo-11",
+      "publishedAt": "2026-11-11T08:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 31,
+        "replies": null,
+        "reposts": 2
+      }
+    },
+    {
+      "externalId": "analysis-demo-12",
+      "publishedAt": "2026-11-12T09:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 35,
+        "replies": 4,
+        "reposts": 3
+      }
+    },
+    {
+      "externalId": "analysis-demo-13",
+      "publishedAt": "2026-11-13T10:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект проект проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 36,
+        "replies": 5,
+        "reposts": 0
+      }
+    },
+    {
+      "externalId": "analysis-demo-14",
+      "publishedAt": "2026-11-14T11:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа тропа тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 40,
+        "replies": 6,
+        "reposts": 1
+      }
+    },
+    {
+      "externalId": "analysis-demo-15",
+      "publishedAt": "2026-11-15T12:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд аккорд аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 44,
+        "replies": 0,
+        "reposts": 2
+      }
+    },
+    {
+      "externalId": "analysis-demo-16",
+      "publishedAt": "2026-11-16T13:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект проект проект проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 45,
+        "replies": null,
+        "reposts": 3
+      }
+    },
+    {
+      "externalId": "analysis-demo-17",
+      "publishedAt": "2026-11-17T14:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа тропа тропа тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 49,
+        "replies": 2,
+        "reposts": 0
+      }
+    },
+    {
+      "externalId": "analysis-demo-18",
+      "publishedAt": "2026-11-18T15:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд аккорд аккорд аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 53,
+        "replies": 3,
+        "reposts": 1
+      }
+    },
+    {
+      "externalId": "analysis-demo-19",
+      "publishedAt": "2026-11-19T16:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект проект проект проект проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 54,
+        "replies": 4,
+        "reposts": 2
+      }
+    },
+    {
+      "externalId": "analysis-demo-20",
+      "publishedAt": "2026-11-20T17:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа тропа тропа тропа тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 58,
+        "replies": 5,
+        "reposts": 3
+      }
+    },
+    {
+      "externalId": "analysis-demo-21",
+      "publishedAt": "2026-11-21T08:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд аккорд аккорд аккорд аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 62,
+        "replies": null,
+        "reposts": 0
+      }
+    },
+    {
+      "externalId": "analysis-demo-22",
+      "publishedAt": "2026-11-22T09:00:00+00:00",
+      "text": "Программирование Java алгоритмы база данных spring код тестирование проект проект проект проект проект проект проект проект ",
+      "language": "ru",
+      "hashtags": [
+        "java"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 63,
+        "replies": 0,
+        "reposts": 1
+      }
+    },
+    {
+      "externalId": "analysis-demo-23",
+      "publishedAt": "2026-11-23T10:00:00+00:00",
+      "text": "Природа поход лес река маршрут прогулка деревья пейзаж тропа тропа тропа тропа тропа тропа тропа тропа ",
+      "language": "ru",
+      "hashtags": [
+        "природа"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 67,
+        "replies": 1,
+        "reposts": 2
+      }
+    },
+    {
+      "externalId": "analysis-demo-24",
+      "publishedAt": "2026-11-24T11:00:00+00:00",
+      "text": "Музыка концерт гитара мелодия песня ритм сцена исполнение аккорд аккорд аккорд аккорд аккорд аккорд аккорд аккорд ",
+      "language": "ru",
+      "hashtags": [
+        "музыка"
+      ],
+      "metricsObservedAt": "2026-12-01T12:00:00Z",
+      "metrics": {
+        "likes": 71,
+        "replies": 2,
+        "reposts": 3
+      }
+    }
+  ]
+}

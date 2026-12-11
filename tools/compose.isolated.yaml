@@ -1,0 +1,20 @@
+# QA overlay only. !override replaces ports, rather than appending working ports.
+# Documentation: https://docs.docker.com/reference/compose-file/merge/#replace-value
+services:
+  postgres:
+    ports: !override
+      - "127.0.0.1:25432:5432"
+  kafka:
+    ports: !override
+      - "127.0.0.1:29092:19092"
+    environment:
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://127.0.0.1:29092
+  analytics:
+    ports: !override
+      - "127.0.0.1:28000:8000"
+  backend:
+    ports: !override
+      - "127.0.0.1:28081:8080"
+  frontend:
+    ports: !override
+      - "127.0.0.1:28080:80"

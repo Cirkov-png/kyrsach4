@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "datasetKind": "synthetic",
+  "origin": {
+    "platform": "archive",
+    "authority": "local",
+    "profileExternalId": "demo-profile"
+  },
+  "posts": [
+    {
+      "externalId": "demo-1",
+      "publishedAt": "2026-11-01T09:15:00+03:00",
+      "text": "Учебная запись со счётчиком.",
+      "language": "ru",
+      "hashtags": [],
+      "metricsObservedAt": "2026-11-02T08:00:00Z",
+      "metrics": { "likes": 0, "replies": null, "reposts": 2 }
+    },
+    {
+      "externalId": "demo-2",
+      "publishedAt": "2026-11-01T11:30:00+03:00",
+      "text": "",
+      "language": null,
+      "hashtags": null,
+      "metricsObservedAt": null,
+      "metrics": { "likes": null, "replies": null, "reposts": null }
+    }
+  ]
+}

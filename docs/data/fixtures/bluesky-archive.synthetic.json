@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "datasetKind": "synthetic",
+  "origin": {
+    "platform": "bluesky",
+    "authority": "public.api.bsky.app",
+    "profileExternalId": "did:example:demo"
+  },
+  "posts": [
+    {
+      "externalId": "at://did:example:demo/app.bsky.feed.post/demo-1",
+      "publishedAt": "2026-11-01T09:15:00Z",
+      "text": "Тестовая публикация #проект",
+      "language": "ru",
+      "hashtags": [
+        "проект"
+      ],
+      "metricsObservedAt": "2026-11-03T10:00:00Z",
+      "metrics": {
+        "likes": 4,
+        "replies": 0,
+        "reposts": 1
+      }
+    }
+  ]
+}

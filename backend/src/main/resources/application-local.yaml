@@ -1,0 +1,3 @@
+app:
+  security:
+    secure-cookie: ${SECURE_COOKIE:false}

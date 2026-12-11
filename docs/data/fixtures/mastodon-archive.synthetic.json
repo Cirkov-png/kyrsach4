@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "datasetKind": "synthetic",
+  "origin": {
+    "platform": "mastodon",
+    "authority": "mastodon.social",
+    "profileExternalId": "9001"
+  },
+  "posts": [
+    {
+      "externalId": "10001",
+      "publishedAt": "2026-11-02T07:30:00.000Z",
+      "text": "Тестовая публикация & тег #проект",
+      "language": "ru",
+      "hashtags": [
+        "проект"
+      ],
+      "metricsObservedAt": "2026-11-03T10:00:00Z",
+      "metrics": {
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0
+      }
+    }
+  ]
+}
